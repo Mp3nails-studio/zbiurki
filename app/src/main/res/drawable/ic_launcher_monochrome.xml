@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Warstwa jednokolorowa: system podstawia na nią kolory z tapety (ikony tematyczne) -->
+    <group
+        android:scaleX="0.15"
+        android:scaleY="0.15"
+        android:translateX="15.6"
+        android:translateY="15.6">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M172,99 H141 A28,28 0 0 0 113,127 V154 A26,26 0 0 1 113,206 V232 A26,26 0 0 1 113,284 V311 A26,26 0 0 1 113,363 V387 A28,28 0 0 0 141,415 H172 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M179,99 H363 A40,40 0 0 1 403,139 V303 H330 A40,40 0 0 0 290,343 V415 H179 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.5"
+            android:pathData="M403,303 H330 A40,40 0 0 0 290,343 V415 Z" />
+    </group>
+</vector>
